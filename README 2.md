@@ -1,4 +1,4 @@
-# AI Interviewer — Voice-Based Civic Engagement Platform
+# VoiceySurvey — Voice-Based Civic Engagement Platform
 AI Interviewer is a voice-based AI agent designed to make data collection, dialogue facilitation, and civic engagement accessible to everyone through a simple phone call — no apps or internet required.
 
 It enables organizations, civic agencies, developers, researchers, and community groups to collect structured and open-ended input from residents in multiple languages and accents, ensuring that community voices are heard early and often in planning processes.
