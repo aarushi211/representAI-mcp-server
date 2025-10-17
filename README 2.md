@@ -1,4 +1,4 @@
-# VoiceySurvey — Voice-Based Civic Engagement Platform
+# VoiceySurvey: Voice-Based Survey Platform
 AI Interviewer is a voice-based AI agent designed to make data collection, dialogue facilitation, and civic engagement accessible to everyone through a simple phone call — no apps or internet required.
 
 It enables organizations, civic agencies, developers, researchers, and community groups to collect structured and open-ended input from residents in multiple languages and accents, ensuring that community voices are heard early and often in planning processes.
@@ -17,23 +17,26 @@ With major upcoming infrastructure and construction projects, including the 2028
 * We are using **ElevenLabs** to trigger calls using an AI agent.
 2. **Transcription and Database**
 * The call is converted to text using the Speech to Text models available on ElevenLabs
-* The transcription is sent to **Zapier** using webhooks.
-* Zapier uses **OpenAI** to structure the transcription to extract relevant information.
-* The structured information is sent to Firebase for storage.
+* The transcription is sent to **LLM**.
+* Using LLM, we structure the transcription to extract relevant information.
+* The structured information is sent to Firebase, which is a NoSQL database for storage.
+* Firebase is connected to our lovable website.
 3. **Report and Visualisation**
 * Using Lovable, we created a landing page.
-* The landing page consists of various visualisations such as heatmaps, histograms, pie charts, etc, using the information.
+* The landing page consists of various visualisations such as heatmaps, histograms, pie charts, etc, using the information stored in Firebase.
+* These visualisations are updated in real time after each call.
 * Through these visualisations, the related people can make informed decisions.
 
-<img width="1289" height="171" alt="image" src="https://github.com/user-attachments/assets/8b57d0d5-5133-4c95-b176-7c301e469edc" />
+![WhatsApp Image 2025-10-17 at 03 50 02_0b470363](https://github.com/user-attachments/assets/73615a86-bdee-4636-abaa-0c65311b507d)
+
 
 ## Advantages over Traditional Surveys
-* Accessible & Inclusive: Works with any phone, supports multiple languages, and reaches underrepresented communities.
-* Higher Engagement: Interactive voice calls encourage participation and allow proactive outreach.
-* Richer Data: Captures open-ended responses and sentiment; AI structures it automatically.
-* Real-Time Insights: Transcriptions are processed and visualised instantly on the dashboard.
-* Scalable & Cost-Effective: AI handles thousands of calls without human intervention.
-* Builds Trust: Community members feel heard, promoting inclusive and data-driven decision-making.
+* **Accessible & Inclusive:** Works with any phone, supports multiple languages, and reaches underrepresented communities.
+* **Higher Engagement:** Interactive voice calls encourage participation and allow proactive outreach.
+* **Richer Data:** Captures open-ended responses and sentiment; AI structures it automatically.
+* **Real-Time Insights:** Transcriptions are processed and visualised instantly on the dashboard.
+* **Scalable & Cost-Effective:** AI handles thousands of calls without human intervention.
+* **Builds Trust:** Community members feel heard, promoting inclusive and data-driven decision-making.
 
 ## Strategic Vision
 The long-term goal is to build an AI-powered civic engagement infrastructure that amplifies underrepresented voices and helps decision-makers listen at scale.
