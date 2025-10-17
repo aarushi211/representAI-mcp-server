@@ -1,0 +1,13 @@
+{
+    "transcript": "Agent: Hi, thanks for calling RepresentAI. How can I help today?\nCustomer: Hey, the audio quality on our latest campaign sounded distorted in parts of Chicago yesterday.\nAgent: I’m sorry about that. Was it on multiple voices or a single voice?\nCustomer: Mostly the ‘Atlas’ voice, but I noticed it on ‘Nova’ once too.\nAgent: Got it. Were you streaming via the realtime API or using pre-generated files?\nCustomer: Realtime API, around 2–4 PM Central. The logs show a few 429s as well.\nAgent: Thanks. I’ll note the timeframe, city, and rate-limit errors. I’ll also open a ticket to review the audio chain and network hops.\nCustomer: Perfect. Anything I can do to avoid this?\nAgent: We recommend enabling jitter buffers and retry backoff. I’ll send you a setup guide.\nCustomer: Great, appreciate it.\nAgent: You’re welcome. I’ll follow up with the report shortly.\n",
+    "metadata": {
+        "source": "demo",
+        "approx_duration_seconds": 85,
+        "city": "Chicago",
+        "voices": [
+            "Atlas",
+            "Nova"
+        ],
+        "window": "2024-10-15T19:00:00Z/2024-10-15T21:00:00Z"
+    }
+}
